@@ -1,0 +1,25 @@
+{
+  "model": "course.learner_76.case_selection_model",
+  "model_description": "Gives each examination case a score, a relative risk indicator for training, from twelve fields of its return such as wages, AGI and filing status.",
+  "aliases": {
+    "champion": "1"
+  },
+  "versions": [
+    {
+      "version": "1",
+      "run_id": "15dd4aa4bbbd4ea690aa3d26f36978b8",
+      "description": "Version 1 was trained on course.returns.model_train, with week 4's twelve features, including the deduction_missing flag and the tax_to_agi and deduction_to_agi ratios."
+    },
+    {
+      "version": "2",
+      "run_id": "8a998a8eeb7b4d408e117385f7fdb4f9",
+      "description": "Version 2 is not being used, since It missed 5 returns with an empty deduction line that version 1 selected. champion is back on version 1."
+    },
+    {
+      "version": "3",
+      "run_id": "9822d86c69c7454995ada1050d5bc2c3",
+      "description": "Version 3 was trained without the 'other income' field, and missed 6 returns that Version 1 selected, such as  CS-2026-0412, each with other income above $15K"
+    }
+  ],
+  "read_at": "2026-12-11T15:40:03+00:00"
+}

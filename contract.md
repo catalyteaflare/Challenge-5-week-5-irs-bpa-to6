@@ -3,13 +3,27 @@
 What `get_score`'s call to the endpoint promises. Fill each part in your own words, but write the field names exactly as `given/signature.json` lists them (the same file as Tuesday's). That file also says which fields are required.
 
 ## Fields in
+*filing_status: required
+*wages_amt: required
+*taxable_interest_amt: required
+*other_income_amt: required
+*total_income: required
+*agi_amt: required
+*deduction_amt: required
+*deduction_missing: required
+*total_tax_amt: required
+*withholding_amt: required
+*tax_to_agi: required
+*deduction_to_agi: required
 
-<!-- Name all twelve fields, in order, and say which are required. Copy the names from given/signature.json: its "inputs" lists them in order, and "required": true marks a required one. -->
 
 ## Back on success
 
-<!-- The status code (a number, such as 200), and where the score is in the response. The last line of get_score in scoring.py shows where it reads the score. -->
+Status 200 is success. The score is found in the first value under predictions (r.json()["predictions"][0]), and can be "yes" or "no".
 
 ## Back on failure
 
-<!-- What get_score returns when the call is refused, gets a bad request, or gets no answer in time. Name each case and its status code; the description of get_score in scoring.py lists them. -->
+Status 401 and 403 are refused call
+requests.exceptions.Timeout is when no answer comes back within 30 seconds
+Status 400 is bad request
+Get_score returns "no score now" for all 3 failures.

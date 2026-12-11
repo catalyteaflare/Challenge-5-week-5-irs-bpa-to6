@@ -6,17 +6,18 @@ The endpoint is shared and its charts may not show your broken calls: `calls.jso
 
 | Number | Value | Unit |
 |---|---|---|
-| Request rate (chart: Response rate) | | per second |
-| Error rate (chart: Response error rates; add the 4XX and 5XX lines) | | per second |
-| Latency P50 (chart: Latency, p50) | | ms |
-| Latency P99 (chart: Latency, p99) | | ms |
+| Request rate (chart: Response rate) | 0.6 | per second |
+| Error rate (chart: Response error rates; add the 4XX and 5XX lines) | 0.035 | per second |
+| Latency P50 (chart: Latency, p50) | 27 | ms |
+| Latency P99 (chart: Latency, p99) | 29  | ms |
 
-Failures I caused on purpose: <!-- how many of your twenty calls were broken, and which -->
+Failures I caused on purpose: 3 calls were broken (calls 4, 11, and 17)
 
-Share of my unbroken calls that failed: <!-- a percentage; cell 11 prints it -->
+Share of my unbroken calls that failed: 0%
 
 Is the endpoint answering as it should, against the limits in README.md? Write yes or no after "Verdict:".
 
-Verdict:
+Verdict: Yes
 
-Why: <!-- one or two sentences: which numbers decide it, and why your own broken calls don't count against the endpoint -->
+Why: The endpoint is answering as it should. The health limits are no more than 15% of your own unbroken calls fail;
+P99 latency under 30,000 ms. We have 0% of our unbroken calls failing (and the broken calls are our own), and P99 is at around 30 ms, well below the allowed 30,000 ms.
