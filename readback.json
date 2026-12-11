@@ -18,8 +18,8 @@
     {
       "version": "3",
       "run_id": "9822d86c69c7454995ada1050d5bc2c3",
-      "description": "Version 3 was trained without the 'other income' field, and missed 6 returns that Version 1 selected, such as  CS-2026-0412, each with other income above $15K"
+      "description": "Version 3 was trained without the 'other income' field, and missed 6 returns that Version 1 selected, such as  CS-2026-0412, each with other income above $15K. Version 3 is taken out of use, and champion went back to Version 1, the last good version."
     }
   ],
-  "read_at": "2026-12-11T15:40:03+00:00"
+  "read_at": "2026-12-11T17:03:36+00:00"
 }

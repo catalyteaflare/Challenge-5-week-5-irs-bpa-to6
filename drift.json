@@ -3,5 +3,5 @@
   "training_average": 7584.05,
   "batch_average": 14959.356,
   "action": "retrain",
-  "reason": "It looks like we are getting newer cases with higher other_income_amt. We need to retrain the model with newer data, and watch that the training average matches batch average more closely"
+  "reason": "It looks like we are getting newer cases with higher other_income_amt: the average nearly doubled, so many new returns sit far outside the range the model was trained on. Retraining is the best option here since we want to train the model on the most up-to-date data. Roll back won't help since Version 1 is already the last good version being used. Accept is risky, since evidence shows that tother income matters for which cases get selected. The next feature to watch could be deduction_missing, which moved second most, about 20%"
 }
